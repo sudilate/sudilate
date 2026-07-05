@@ -26,10 +26,19 @@ I'm a Software Engineer focused on building scalable, high-performance systems a
 ![MindsDB](https://img.shields.io/badge/MindsDB-1A2B3C?style=for-the-badge)
 ![NoSQL](https://img.shields.io/badge/NoSQL-333333?style=for-the-badge)
 
-**Frameworks & Environment**  
+**Frameworks, Runtime & Environment**  
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Node.js](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=ethereum&logoColor=black)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Neovim](https://img.shields.io/badge/Neovim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white)
+
+I usually work across the full stack: Rust and Bun/Fastify services for high-throughput APIs, React for product interfaces, PostgreSQL/MongoDB/Chroma-backed data layers, and Docker/Kubernetes-based environments for deployable systems. A lot of my current work also connects decentralized identity, verifiable credentials, blockchain ecosystems, cryptographic services, and AI-agent workflows into production-ready DPI/DPG platforms.
 
 ---
 
